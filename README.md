@@ -1,0 +1,2 @@
+# sevgilime-zel
+pamuk sekerim
